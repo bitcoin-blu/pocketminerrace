@@ -38,3 +38,8 @@ npm-debug.log
 # macOS Finder metadata
 .DS_Store
 
+# Local secrets and certificates
+.env
+.env.*
+*.pem
+

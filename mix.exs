@@ -4,7 +4,7 @@ defmodule Nerdminerrace.MixProject do
   def project do
     [
       app: :nerdminerrace,
-      version: "0.1.20",
+      version: "0.1.21",
       elixir: "~> 1.17",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
